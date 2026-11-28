@@ -3,9 +3,12 @@
 	"description" : "Horde Town",
 	"author" : "VCMI ROFL",
 	"contact" : "http://forum.vcmi.eu/index.php",
-	"version" : "1.25",
+	"version" : "1.26",
 	"modType" : "Town",
 	"changelog" : {
+		"1.26" : [
+			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MIN -> AT_MOST."
+		],
 		"1.25" : [
 			"Update to vcmi-1.8 format"
 		],
